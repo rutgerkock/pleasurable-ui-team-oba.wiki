@@ -18,3 +18,4 @@
 We werken op Tom zijn github-repo via branches en een project board.
 
 # Project Board
+We werken met het team op een project board waar we taken verdelen en inzicht hebben in wat er gedaan moet worden. Zie: [Project Board](https://github.com/users/TomDeeterink1/projects/3/views/1)
