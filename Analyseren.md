@@ -36,3 +36,6 @@ Wat er nog gedaan moet worden is het samenvoegen van de code en kleine dingen op
 
 ## Hoe gaat de samenwerking? Wat gaat goed? wat kan beter?
 Samenwerking gaat goed. We hebben een duidelijke taakverdeling waar we ons aan houden. Werken via pull-requests gaat goed, was beetje ingewikkeld maar we hebben bedacht dat we de code samenvoegen via Tom, zodat overzicht bewaard blijft. Ook hebben we afspraken gemaakt over de manier waarop we ID's geven en css indelen. 
+
+
+![image](https://github.com/rutgerkock/pleasurable-ui-team-oba/assets/114153177/fe6c93d6-1c7e-4af6-867a-2e78c3153ca0)
