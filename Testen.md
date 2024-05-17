@@ -81,3 +81,8 @@ De code ziet er goed en organised uit Rutger! Gebruik je geen nesting? En welke 
 Ik zie in je user-all.ejs nog een style staan. Zet deze anders in je css!
 
 Voorderest goed gewerkt, het ziet er strak uit!
+
+
+_Daan645 left a comment_
+
+Probeer met comments in je css te zeggen voor wek onderdeel het is, dit maakt het overzichtelijk.
