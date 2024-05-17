@@ -75,6 +75,7 @@ Hier een schets om aan te geven hoe de data liep en hoe dat fout ging, en nu goe
 
 # Feedback pull request 17/05/24
 _TomDeeterink1 left a comment_
+
 De code ziet er goed en organised uit Rutger! Gebruik je geen nesting? En welke overweging maak je hier in?
 
 Ik zie in je user-all.ejs nog een style staan. Zet deze anders in je css!
