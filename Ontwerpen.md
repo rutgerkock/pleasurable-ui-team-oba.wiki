@@ -11,4 +11,5 @@ Op deze pagina kan de gebruiker inzicht krijgen in zijn/haar geleende items. Dit
 
 
 ## User-All
+Op deze pagina kan het hoofd van het abbonement inzicht krijgen in de geleende items van het hele gezin. Hier is een lijst met alle familieleden en hun details. Hier is visuele feedback rondom de inleverdatums van de geleende items.
 ![image](https://github.com/rutgerkock/pleasurable-ui-team-oba/assets/114153177/24319923-4533-477a-a76b-9d3f2aaf893c)
