@@ -2,11 +2,11 @@
 Ik heb op afbeeldingen verschillende formaten en manier van laden toegepast om grote afbeeldingen te verminderen in formaat. Als voorbeeld het inladen van de profielfoto's van de gebruikers. Hier geef ik ze een maximaal formaat en probeer ik verschillende bestandstypes. Als dit allemaal geen optie is valt hij terug naar een stnadaard ```<img>``` element, met een lazy-loading waarde, zodat de pagina geen last heeft van grote profielfoto's als de pagina geladen wordt.
 
 ```
-                                <picture>
-                                    <source srcset="https://fdnd-agency.directus.app/assets/<%= user.data.avatar %>?format=avif" media="(max-width: 160px)" type="image/avif">
-                                    <source srcset="https://fdnd-agency.directus.app/assets/<%= user.data.avatar %>?format=webp" type="image/webp">
-                                    <img src="https://fdnd-agency.directus.app/assets/<%= user.data.avatar %>" loading="lazy"/>
-                                </picture>
+<picture>
+    <source srcset="https://fdnd-agency.directus.app/assets/<%= user.data.avatar %>?format=avif" media="(max-width: 160px)" type="image/avif">
+    <source srcset="https://fdnd-agency.directus.app/assets/<%= user.data.avatar %>?format=webp" type="image/webp">
+    <img src="https://fdnd-agency.directus.app/assets/<%= user.data.avatar %>" loading="lazy"/>
+</picture>
 ```
 ![image](https://github.com/rutgerkock/pleasurable-ui-team-oba/assets/114153177/7861dcd1-1835-45dd-b001-748789a1a821)
 
