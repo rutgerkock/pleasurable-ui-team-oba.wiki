@@ -36,3 +36,7 @@ app.get('/user-all', function(request, response) {
     })
 });
 ```
+
+
+# User-all page
+Ik ben begonnen met het bouwen van deze pagina aan de hand van mijn ontwerp, hier heb ik nagedacht over wat voor elementen mijn pagina uit zal gaan bestaan, en heb eerst een html skelet opgezet, met data, zonder CSS/JS. Ik liep tijdens het presenteren van de data tegen een probleem aan met het weergeven van de gelinkte items, [hier](https://github.com/rutgerkock/pleasurable-ui-team-oba/wiki/Testen#probleem-linked_items) staat hoe ik dat heb opgelost. Toen ik de correcte data had ben ik bezig geweest met de indeling zoals in mijn ontwerp. 
