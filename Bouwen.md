@@ -40,3 +40,11 @@ app.get('/user-all', function(request, response) {
 
 # User-all page
 Ik ben begonnen met het bouwen van deze pagina aan de hand van mijn ontwerp, hier heb ik nagedacht over wat voor elementen mijn pagina uit zal gaan bestaan, en heb eerst een html skelet opgezet, met data, zonder CSS/JS. Ik liep tijdens het presenteren van de data tegen een probleem aan met het weergeven van de gelinkte items, [hier](https://github.com/rutgerkock/pleasurable-ui-team-oba/wiki/Testen#probleem-linked_items) staat hoe ik dat heb opgelost. Toen ik de correcte data had ben ik bezig geweest met de indeling zoals in mijn ontwerp. 
+
+Ik ben daarna bezig geweest met het verrijken van de pagina met Javascript. Hier ben ik het langste mee bezig geweest. Ik voeg classes toe aan items die bijna terug zouden moeten gebracht worden, ik sorteer de items op datum en bereken het totale bedrag voor de gebruiker. Hier bereken ik bijv. het totale bedrag.
+
+```
+const totalAmount = user.data.linked_item.reduce((total, item) => total + parseFloat(item.oba_item_id.price), 0);
+<p><strong>€ <%= totalAmount.toFixed(2) %></strong> totaal aan het lenen</p>
+
+```
