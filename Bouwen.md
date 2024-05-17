@@ -48,3 +48,14 @@ const totalAmount = user.data.linked_item.reduce((total, item) => total + parseF
 <p><strong>€ <%= totalAmount.toFixed(2) %></strong> totaal aan het lenen</p>
 
 ```
+
+Ook verander ik de datums naar een prettiger te lezen formaat.
+```
+<li class="<%= classList %>">
+    <div><%= item.oba_item_id.title %></div>
+    <div><%= item.oba_item_id.auteur %></div>
+    <div>
+        %= itemDate.toLocaleString('nl-NL', { month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }) %>
+    </div>
+</li>
+```
