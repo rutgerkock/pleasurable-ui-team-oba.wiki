@@ -72,3 +72,11 @@ Dat loopt nog even door met andere data. Door deze query te gebruiken in mijn ro
 
 Hier een schets om aan te geven hoe de data liep en hoe dat fout ging, en nu goed gaat.
 ![image](https://github.com/rutgerkock/pleasurable-ui-team-oba/assets/114153177/fd62412c-94a3-40df-968c-1d92a494fe9f)
+
+# Feedback pull request 17/05/24
+_TomDeeterink1 left a comment_
+De code ziet er goed en organised uit Rutger! Gebruik je geen nesting? En welke overweging maak je hier in?
+
+Ik zie in je user-all.ejs nog een style staan. Zet deze anders in je css!
+
+Voorderest goed gewerkt, het ziet er strak uit!
