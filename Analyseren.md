@@ -78,3 +78,15 @@ De correcte query om de gewilde data te krijgen had dit moeten zijn: ```https://
 ```
 
 Dat loopt nog even door met andere data. Door deze query te gebruiken in mijn routes in server.js kreeg ik de correcte data op mijn pagina. Dat ziet er dan zo uit: ```(fetchJson(apiProfile + `/${id}?fields=*,linked_item.oba_item_id.*`));``` Hier loop ik voor elk ID in mijn lijst met gebruikers door de lijst met linked items heen, die ik dan verzend naar mijn pagina.
+
+
+# Kampvuursessie 16/6/24
+Kampvuursessie na week 1 om de samenwerking en het progress te bespreken.
+
+## Wat willen jullie opleveren?
+
+## Hoe ver zijn jullie?
+
+## Wat moet er nog gedaan worden?
+
+## Hoe gaat de samenwerking? Wat gaat goed? wat kan beter?
