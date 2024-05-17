@@ -79,14 +79,22 @@ De correcte query om de gewilde data te krijgen had dit moeten zijn: ```https://
 
 Dat loopt nog even door met andere data. Door deze query te gebruiken in mijn routes in server.js kreeg ik de correcte data op mijn pagina. Dat ziet er dan zo uit: ```(fetchJson(apiProfile + `/${id}?fields=*,linked_item.oba_item_id.*`));``` Hier loop ik voor elk ID in mijn lijst met gebruikers door de lijst met linked items heen, die ik dan verzend naar mijn pagina.
 
+Hier een schets om aan te geven hoe de data liep en hoe dat fout ging, en nu goed gaat.
+![image](https://github.com/rutgerkock/pleasurable-ui-team-oba/assets/114153177/fd62412c-94a3-40df-968c-1d92a494fe9f)
+
+
 
 # Kampvuursessie 16/6/24
 Kampvuursessie na week 1 om de samenwerking en het progress te bespreken.
 
 ## Wat willen jullie opleveren?
+Een website voor de Oba waar de gebruiker inzicht heeft in wat er geleend wordt, kan zien wat er te lenen valt en een overzicht voor het hoofd van de familie. In dat overzicht moet het hoofd zicht krijgen in wat er door de hele familie geleend wordt. Dit willen we toegankelijk maken voor verschillende gebruikers op verschillende apparaten op verschillende browsers met verschillende netwerken. 
 
 ## Hoe ver zijn jullie?
+We hebben het grootste deel van de pagina's af, deels moeten er kleine dingen toegevoegd worden, zoals het verbeteren van de mobiele weergave op de overzicht pagina voor het gezinshoofd. Ook moeten we vandaag of de komende dagen alles samenvoegen op de main-branch.
 
 ## Wat moet er nog gedaan worden?
+Wat er nog gedaan moet worden is het samenvoegen van de code en kleine dingen op de pagina's afmaken.
 
 ## Hoe gaat de samenwerking? Wat gaat goed? wat kan beter?
+Samenwerking gaat goed. We hebben een duidelijke taakverdeling waar we ons aan houden. Werken via pull-requests gaat goed, was beetje ingewikkeld maar we hebben bedacht dat we de code samenvoegen via Tom, zodat overzicht bewaard blijft. Ook hebben we afspraken gemaakt over de manier waarop we ID's geven en css indelen. 
