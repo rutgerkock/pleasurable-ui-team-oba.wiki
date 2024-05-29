@@ -59,3 +59,26 @@ Ook verander ik de datums naar een prettiger te lezen formaat.
     </div>
 </li>
 ```
+
+
+## JS uit nieuw design
+Ik heb in mijn nieuwe ontwerp vanaf de basis rekening gehouden met het uitschakelijk van JS. Op deze manier voeg ik alleen bepaalde styling toe wanneer JS functioneert.
+
+```
+    .js-enabled .family-list li {
+        width: 16vw;
+        height: 24vw;
+        flex-direction: row;
+    }
+    
+    .js-enabled .hidden {
+        opacity: 0;
+        width: 0;
+    }
+```
+```
+document.addEventListener("DOMContentLoaded", function() {
+    document.body.classList.add('js-enabled');
+});
+```
+<img width="1455" alt="Screenshot 2024-05-29 at 10 31 45" src="https://github.com/rutgerkock/pleasurable-ui-team-oba/assets/114153177/5255d511-994c-40f8-a3e4-002516f14c2a">
