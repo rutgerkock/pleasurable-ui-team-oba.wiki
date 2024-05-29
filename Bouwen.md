@@ -81,4 +81,9 @@ document.addEventListener("DOMContentLoaded", function() {
     document.body.classList.add('js-enabled');
 });
 ```
+**Met JS:**
 <img width="1455" alt="Screenshot 2024-05-29 at 10 31 45" src="https://github.com/rutgerkock/pleasurable-ui-team-oba/assets/114153177/5255d511-994c-40f8-a3e4-002516f14c2a">
+
+**Zonder JS:**
+![image](https://github.com/rutgerkock/pleasurable-ui-team-oba/assets/114153177/f26d6318-8192-41a9-9689-3ee8bb3ae6c0)
+
