@@ -70,3 +70,6 @@ We willen door de pagina gaan op chronologische volgorde zoals een gebruiker er 
 
 
 
+## Feedback
+Functionaliteit erg goed, zie de meerwaarde van de functie. De pagina ziet er netjes uit, misschien een beetje druk maar erg functioneel.
+
