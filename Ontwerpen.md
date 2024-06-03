@@ -3,6 +3,9 @@ Ik heb een ontwerp gemaakt voor 2 pagina's voor de Oba site, in de Oba huisstijl
 
 ![image](https://github.com/rutgerkock/pleasurable-ui-team-oba/assets/114153177/27d502c1-4039-40cd-83f1-f8ac51999ce5)
 
+## Sitemap
+We hebben een sitemap gemaakt om overzicht te creeeren voor een taakverdeling en inzicht te krijgen in de routes die we moeten schrijven. Hieronder bijv. de routes voor mijn pagina's
+![AFA1C9A7-3E8A-4B08-84C4-6E0793A3E843_1_105_c](https://github.com/rutgerkock/pleasurable-ui-team-oba/assets/114153177/4e1bf946-5cc9-4f86-a817-179ad9de3e9c)
 
 
 ## /user-overview/:id
